@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tahu Segar — Jujur, Segar, Transparan</title>
+  <meta name="description"
+    content="Tahu putih segar dibuat setiap pagi. Lihat dapur kami, tahu harga kami, pesan langsung.">
+  <meta name="theme-color" content="#7ac61f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="announce" id="announce">Gratis ongkir untuk pesanan di atas <span id="freeLabel">Rp100.000</span> · Dibuat
+    setiap pagi</div>
+
+  <header class="header">
+    <a href="#top" class="logo">Tahu<span>Segar</span></a>
+    <nav class="nav" id="nav" aria-label="Menu utama">
+      <a href="#produk">Produk</a>
+      <a href="#dapur">Dapur Kami</a>
+      <a href="#angka">Transparansi</a>
+      <a href="#harga">Harga</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-btn" id="openCart" aria-label="Buka keranjang">Keranjang (<span
+          id="cartCount">0</span>)</button>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Laporan Dapur · Edisi 2026</p>
+        <h1>Kualitas.<br>Kejujuran.<br>Transparansi.</h1>
+        <p class="lead">Satu tahun lagi kami membuat tahu bersama. Terima kasih kepada setiap pelanggan yang percaya
+          pada tahu yang dibuat dari kedelai pilihan, air, dan tangan yang sama setiap pagi.</p>
+        <div class="hero-cta">
+          <a href="#produk" class="btn">Belanja Tahu</a>
+          <a href="#dapur" class="btn btn-ghost">Lihat dapur kami →</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="img/tahu-1.jpg" alt="Potongan tahu putih segar di atas piring hijau">
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro">
+      <p>Kami tidak menyembunyikan apa pun. Dari mana kedelai datang, bagaimana tahu dibuat, sampai berapa harga yang
+        kami bayar dan kami jual. Semua kami tulis di halaman ini.</p>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" id="angka">
+      <div class="stat">
+        <h2><span class="count" data-to="100">0</span>%</h2>
+        <h3>Dibuat Segar</h3>
+        <p>Setiap pagi, dari kedelai dan air. Tanpa pengawet, tanpa formalin, dan tidak ada stok lama.</p>
+      </div>
+      <div class="stat">
+        <h2>Kenali <em>Setiap Tangan</em></h2>
+        <h3>Dari Dapur ke Meja Anda</h3>
+        <p>Pembuat yang sama, resep yang sama, tahun demi tahun. Anda bisa bertanya langsung siapa yang membuat tahu
+          Anda.</p>
+      </div>
+      <div class="stat">
+        <h2><span class="count" data-to="4">0</span> Produk, <span class="count" data-to="1">0</span> Dapur</h2>
+        <h3>Harga Dibuka Penuh</h3>
+        <p>Rincian biaya per kilo kami terbitkan di bagian <a href="#harga">Harga Jujur</a>.</p>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products" id="produk">
+      <div class="section-head">
+        <p class="eyebrow">Belanja</p>
+        <h2>Tahu hari ini</h2>
+      </div>
+      <div class="filters" id="filters" role="tablist">
+        <button class="chip active" data-f="semua">Semua</button>
+        <button class="chip" data-f="satuan">Satuan</button>
+        <button class="chip" data-f="paket">Paket</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <!-- DAPUR -->
+    <section class="kitchen" id="dapur">
+      <div class="kitchen-text">
+        <p class="eyebrow">Dapur Kami</p>
+        <h2>Beginilah tahu Anda dibuat</h2>
+        <p>Bukan pabrik mengilap, melainkan dapur rumahan yang bekerja dari subuh. Kami lebih suka Anda melihat apa
+          adanya daripada hanya membaca janji di kemasan.</p>
+        <ol class="steps">
+          <li><b>Rendam &amp; giling.</b> Kedelai direndam, digiling, lalu dimasak.</li>
+          <li><b>Saring &amp; gumpalkan.</b> Sari kedelai disaring dan digumpalkan di bak ubin.</li>
+          <li><b>Cetak &amp; potong.</b> Dicetak, ditekan, dipotong, lalu direndam air bersih.</li>
+          <li><b>Kemas &amp; kirim.</b> Dikemas hari itu juga dan diantar sebelum siang.</li>
+        </ol>
+      </div>
+      <div class="kitchen-imgs">
+        <figure><img src="img/dapur-2.jpg" alt="Dapur pembuatan tahu dengan drum dan bak ubin" loading="lazy">
+          <figcaption>Proses penggumpalan pagi hari</figcaption>
+        </figure>
+        <figure><img src="img/dapur-1.jpg" alt="Bak ubin dan drum tempat merendam tahu" loading="lazy">
+          <figcaption>Bak ubin tempat tahu dicetak</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- HARGA -->
+    <section class="price" id="harga">
+      <div class="section-head">
+        <p class="eyebrow">Harga Jujur</p>
+        <h2>Ke mana uang Anda pergi</h2>
+        <p class="muted">Contoh rincian untuk 1 kg tahu putih. Angka dapat Anda ubah sesuai kondisi usaha Anda di
+          <code>script.js</code>.
+        </p>
+      </div>
+      <div class="bar" id="bar"></div>
+      <ul class="legend" id="legend"></ul>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="news">
+      <h2>Kabar dari dapur</h2>
+      <p>Info stok, promo, dan catatan harga kedelai. Seminggu sekali, tidak lebih.</p>
+      <form id="newsForm" class="news-form">
+        <input type="email" required placeholder="Alamat email Anda" aria-label="Email">
+        <button class="btn" type="submit">Berlangganan</button>
+      </form>
+      <p class="form-msg" id="newsMsg" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="footer" id="kontak">
+    <div>
+      <a href="#top" class="logo">Tahu<span>Segar</span></a>
+      <p>Jl. Grogol Kalibening<br>Rantauprapat | Sumatera Utara</p>
+      <p><a href="https://www.instagram.com/ajii_ramadhan19/" target="_blank" rel="noopener">Instagram</a> · <a href="#"
+          id="waLink" target="_blank" rel="noopener">WhatsApp</a></p>
+    </div>
+    <div>
+      <h4>Belanja</h4>
+      <a href="#produk">Semua tahu</a><a href="#produk">Paket</a>
+    </div>
+    <div>
+      <h4>Tentang</h4>
+      <a href="#dapur">Dapur kami</a><a href="#harga">Harga jujur</a><a href="#angka">Transparansi</a>
+    </div>
+    <p class="copy">© 2026 Tahu Segar. Semua hak dilindungi | Ajii Ramadhan</p>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="drawer-head">
+      <h3>Keranjang</h3><button id="closeCart" aria-label="Tutup">✕</button>
+    </div>
+    <div class="ship">
+      <p id="shipMsg"></p>
+      <div class="ship-bar"><i id="shipFill"></i></div>
+    </div>
+    <div class="items" id="items"></div>
+    <div class="drawer-foot">
+      <div class="row"><span>Subtotal</span><b id="subtotal">Rp0</b></div>
+      <div class="row"><span>Ongkir</span><b id="shipCost">Rp0</b></div>
+      <div class="row total"><span>Total</span><b id="total">Rp0</b></div>
+      <button class="btn full" id="checkoutBtn" disabled>Checkout</button>
+    </div>
+  </aside>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <form class="modal-box" id="checkoutForm">
+      <h3>Data pemesanan</h3>
+      <label>Nama<input name="nama" required></label>
+      <label>No. WhatsApp<input name="hp" type="tel" required placeholder="08xxxxxxxxxx"></label>
+      <label>Alamat pengiriman<textarea name="alamat" rows="3" required></textarea></label>
+      <label>Catatan<input name="catatan" placeholder="Opsional"></label>
+      <p class="muted small">Pesanan dikirim ke WhatsApp penjual untuk konfirmasi dan pembayaran.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="cancelCheckout">Batal</button>
+        <button type="submit" class="btn">Kirim pesanan</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+
+</html>
